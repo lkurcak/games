@@ -22,4 +22,6 @@
 
 ## Done
 
+- Every pull request has its title checked, by forge's shared workflow, and Dependabot moves the
+  actions' pins once a month.
 - A review of games, its first: five findings, under Later.
